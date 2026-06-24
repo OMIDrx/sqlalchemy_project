@@ -1,7 +1,7 @@
 from sqlalchemy import create_engine,Column,Integer,String,Float
-from sqlalchemy.orm import declarative_base,sessionmaker #class ro migire b table tabdil mikone
+from sqlalchemy.orm import declarative_base,sessionmaker 
 
-engine = create_engine('sqlite:///Teacher.db',echo=False) #echo : dastorat sql ro to terminal minevise ==> True
+engine = create_engine('sqlite:///Teacher.db',echo=False) 
 engine.connect()
 
 Base = declarative_base()
@@ -31,7 +31,7 @@ user2 = User(full_name = 'omid',personal_id = '22',salary = 17.88)
 sessionlocal.add_all([user1,user2])
 
 sessionlocal.commit()
-'''
+
 #-----------------------------------------------------
 #select user all
 
